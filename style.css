@@ -1,0 +1,23 @@
+body {
+    background-color: black;
+    background-image: url("src/gol.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+*{
+    text-align: center;
+    color: white;
+}
+
+h1{
+    font-size: 100px;
+    background-color: black;
+    padding: 20px;
+}
+
+.atv{
+    background-color: black;
+    padding: 20px;
+    margin-left: 650px;
+    margin-right: 650px;
+}
